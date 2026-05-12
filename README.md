@@ -1,5 +1,7 @@
 # Starbucks Customer Ordering Patterns - EDA Analysis
 
+![Starbucks Logo](images/starbucks.jpg)
+
 A comprehensive exploratory data analysis of Starbucks customer ordering patterns to uncover insights about customer behavior, preferences, and operational performance.
 
 ## 📊 Project Overview
