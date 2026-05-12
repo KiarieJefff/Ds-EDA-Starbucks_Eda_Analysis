@@ -63,25 +63,35 @@ The dataset contains the following columns:
 - Rewards program adoption rates
 - Geographic and location type preferences
 
+![Customer Demographics Analysis](images/readme_customer_demographics.png)
+
 ### Ordering Patterns
 - Peak hours, days, and seasons
 - Channel preferences (Drive-Thru, Mobile App, Kiosk, In-Store)
 - Regional variations in ordering behavior
+
+![Ordering Patterns Analysis](images/readme_ordering_patterns.png)
 
 ### Product Preferences
 - Most popular drink categories
 - Customization patterns
 - Food item pairing trends
 
+![Product Preferences Analysis](images/readme_product_preferences.png)
+
 ### Financial Performance
 - Average order values by customer segment
 - Spending patterns across channels and regions
 - Cart size and correlation with total spend
 
+![Financial Performance Analysis](images/readme_financial_performance.png)
+
 ### Operational Excellence
 - Fulfillment time analysis
 - Customer satisfaction drivers
 - Channel performance comparison
+
+![Operational Excellence Analysis](images/readme_operational_excellence.png)
 
 ## 📈 Business Recommendations
 
@@ -115,11 +125,25 @@ The main notebook includes the following analysis sections:
 
 ## 🚀 Usage
 
+### Run Complete Analysis
 Run the notebook cells sequentially to:
 1. Load and explore the dataset
 2. Generate comprehensive visualizations
 3. Extract key insights and statistics
 4. Review business recommendations
+
+### Generate README Plots
+To regenerate all plots used in this README:
+```bash
+cd src
+python readme_plots.py
+```
+This will create all 5 visualization files in the `images/` directory:
+- `readme_customer_demographics.png`
+- `readme_ordering_patterns.png` 
+- `readme_product_preferences.png`
+- `readme_financial_performance.png`
+- `readme_operational_excellence.png`
 
 ## 📝 Notes
 
