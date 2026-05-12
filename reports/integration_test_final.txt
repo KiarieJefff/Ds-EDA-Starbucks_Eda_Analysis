@@ -1,0 +1,6 @@
+STARBUCKS EDA - INTEGRATION TEST
+Generated: 2026-03-04 13:02:17
+Dataset: 100,000 orders, 14,988 customers
+Avg Order Value: $14.87
+Avg Satisfaction: 3.69/5
+Status: ALL SYSTEMS OPERATIONAL
